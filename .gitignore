@@ -6,3 +6,6 @@
 !.gitmodules
 !ajan-telegram
 !hivemind-kapi
+!kovan-*/
+!kovan-*/**
+__pycache__/
