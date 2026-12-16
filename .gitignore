@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!KURULUM.md
+!paketle.py
+!.gitmodules
+!ajan-telegram
+!hivemind-kapi

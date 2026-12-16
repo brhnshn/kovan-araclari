@@ -1,0 +1,6 @@
+[submodule "ajan-telegram"]
+	path = ajan-telegram
+	url = https://github.com/brhnshn/ajan-telegram.git
+[submodule "hivemind-kapi"]
+	path = hivemind-kapi
+	url = https://github.com/brhnshn/hivemind-kapi.git
